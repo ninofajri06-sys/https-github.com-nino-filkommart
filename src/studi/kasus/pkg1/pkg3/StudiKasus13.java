@@ -7,7 +7,7 @@ package studi.kasus.pkg1.pkg3;
 import java.util.Scanner;
 
 /**
- *
+ *punya nino
  * @author ninof
  */
 public class StudiKasus13 {
